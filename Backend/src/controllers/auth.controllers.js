@@ -196,26 +196,6 @@ export async function verifyEmail(req,res) {
 
 }
 
-// export const logout = async (req, res) => {
-
-
-//     // res.clearCookie("token");
-
-//     // return res.status(200).json({
-//     //     success: true,
-//     //     message: "Logged out successfully",
-//     // });
-
-//     res.clearCookie("token", {
-//          httpOnly: true,
-//          secure: process.env.NODE_ENV === "production",
-//          sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
-//     });
-// };
-
-
-
-
 export const logout = async (req, res) => {
     res.clearCookie("token", {
         httpOnly: true,
